@@ -58,7 +58,7 @@ class FormatoEstandar(logging.Formatter):
             t = datetime.fromtimestamp(record.created, TZ)
             z = t.strftime("%z")
             return t.strftime("%Y-%m-%d %H:%M:%S ") + (z[:3] if z.endswith("00") else z)
-        except Exception:
+        except Exception:  # noqa: BLE001
             # Al apagarse el intérprete (p. ej. aiohttp avisando una sesión sin cerrar desde __del__),
             # zoneinfo ya no puede importar y logging vuelca su error SIN formato al -error.log de pm2.
             # Buenos Aires no tiene horario de verano: -03 fijo, con el módulo time (builtin).

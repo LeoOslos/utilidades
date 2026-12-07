@@ -3,6 +3,7 @@
 !.gitignore
 !README.md
 !pyproject.toml
+!ruff.toml
 !registro_log.py
 !tests/
 !tests/test_registro_log.py

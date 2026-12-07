@@ -56,7 +56,7 @@ class RegistroLog(unittest.TestCase):
     def test_traceback_con_prefijo_en_cada_linea(self):
         def fallar(log):
             try:
-                1 / 0
+                1 / 0  # noqa: B018  a propósito, para el traceback
             except ZeroDivisionError:
                 log.exception("falló")
         lineas = self.capturar(fallar)

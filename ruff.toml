@@ -1,0 +1,7 @@
+# Solo errores reales, nada de estilo: pyflakes (F), bugbear (B), `except Exception` (BLE001),
+# `subprocess.run` sin `check` (PLW1510) y `noqa` que sobran (RUF100). Lo viejo, marcado por línea.
+required-version = "==0.17.6"
+target-version = "py310"
+
+[lint]
+select = ["F", "B", "BLE001", "PLW1510", "RUF100"]
